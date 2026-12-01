@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f4f3ee"/>
+  <path d="M0 0h1200v24H0z" fill="#bfda6f"/>
+  <circle cx="1010" cy="104" r="180" fill="#e7e9e2"/>
+  <circle cx="1010" cy="104" r="116" fill="none" stroke="#18211f" stroke-width="2" opacity=".35"/>
+  <circle cx="1010" cy="104" r="7" fill="#bfda6f"/>
+  <text x="92" y="112" fill="#68736e" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3">PORTFÓLIO &amp; CURRÍCULO</text>
+  <text x="92" y="250" fill="#18211f" font-family="Arial, sans-serif" font-size="72" font-weight="700">Suiany Xavier</text>
+  <text x="92" y="322" fill="#18211f" font-family="Arial, sans-serif" font-size="38">Desenvolvedora em formação.</text>
+  <path d="M92 404h260" stroke="#18211f" stroke-width="2"/>
+  <text x="92" y="458" fill="#68736e" font-family="Arial, sans-serif" font-size="25">Construindo possibilidades com código.</text>
+  <text x="92" y="555" fill="#18211f" font-family="Arial, sans-serif" font-size="25" font-weight="700">suiany-xavier.github.io/meu-curriculo-dev</text>
+  <text x="1080" y="555" fill="#18211f" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="end">SX</text>
+</svg>

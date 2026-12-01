@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Segurança -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; img-src 'self' data: https:; connect-src 'none';"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="Currículo e portfólio de Suiany Xavier, desenvolvedora em formação, com foco em desenvolvimento de software e interesse em banco de dados e análise de dados."
+    />
+    <meta name="author" content="Suiany Xavier" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#18211f" />
+
+    <!-- Canonical -->
+    <link
+      rel="canonical"
+      href="https://suiany-xavier.github.io/meu-curriculo-dev/"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://suiany-xavier.github.io/meu-curriculo-dev/"
+    />
+    <meta
+      property="og:title"
+      content="Suiany Xavier | Desenvolvedora em formação"
+    />
+    <meta
+      property="og:description"
+      content="Currículo e portfólio de Suiany Xavier, desenvolvedora em formação, com foco em desenvolvimento de software e interesse em banco de dados e análise de dados."
+    />
+    <meta
+      property="og:image"
+      content="https://suiany-xavier.github.io/meu-curriculo-dev/social-preview.png"
+    />
+    <meta
+      property="og:image:alt"
+      content="Suiany Xavier, desenvolvedora em formação"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Suiany Xavier | Desenvolvedora em formação"
+    />
+    <meta
+      name="twitter:description"
+      content="Currículo e portfólio de Suiany Xavier, desenvolvedora em formação, com foco em desenvolvimento de software e interesse em banco de dados e análise de dados."
+    />
+    <meta
+      name="twitter:image"
+      content="https://suiany-xavier.github.io/meu-curriculo-dev/social-preview.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Suiany Xavier, desenvolvedora em formação"
+    />
+
+    <title>Suiany Xavier | Desenvolvedora em formação</title>
+
+    <!-- Fontes: preconnect + preload para evitar FOIT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="assets/css/styles.css?v=7" />
+
+    <!-- Script -->
+    <script src="assets/js/script.js?v=7" defer></script>
+  </head>
+
+  <body>
+    <!-- Menu mobile (drawer) -->
+    <nav
+      class="mobile-nav"
+      id="mobile-nav"
+      aria-label="Menu de navegação mobile"
+    >
+      <div class="mobile-nav-overlay" aria-hidden="true"></div>
+      <div class="mobile-nav-drawer">
+        <a href="#sobre"><b>01</b> Sobre mim</a>
+        <a href="#projetos"><b>02</b> Projetos</a>
+        <a href="#tecnologias"><b>03</b> Tecnologias</a>
+        <a href="#jornada"><b>04</b> Jornada</a>
+        <a href="#estudos"><b>05</b> Estudos</a>
+        <a href="#contato"><b>06</b> Contato</a>
+      </div>
+    </nav>
+
+    <div class="site-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#top" aria-label="Voltar ao início">
+          <span>SX</span>
+          <i aria-hidden="true"></i>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a class="active" href="#sobre"><b>01</b> Sobre mim</a>
+          <a href="#projetos"><b>02</b> Projetos</a>
+          <a href="#tecnologias"><b>03</b> Tecnologias</a>
+          <a href="#jornada"><b>04</b> Jornada</a>
+          <a href="#estudos"><b>05</b> Estudos</a>
+          <a href="#contato"><b>06</b> Contato</a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <span class="availability"
+            ><i aria-hidden="true"></i> Aberta a conexões</span
+          >
+          <div class="sidebar-links">
+            <a href="mailto:suiany.tech@gmail.com">Email</a>
+            <a
+              href="https://www.linkedin.com/in/suiany-xavier-b90668338/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn ↗</a
+            >
+          </div>
+        </div>
+      </aside>
+
+      <main id="top">
+        <header class="topbar">
+          <span class="location">Nova Venécia — ES / BR</span>
+          <div class="topbar-actions">
+            <button
+              class="theme-toggle"
+              type="button"
+              aria-label="Alternar entre tema claro e escuro"
+              aria-pressed="false"
+            >
+              <span aria-hidden="true">☼</span>
+              <span class="toggle-track" aria-hidden="true"><i></i></span>
+              <span aria-hidden="true">☾</span>
+            </button>
+            <button
+              class="hamburger"
+              type="button"
+              aria-label="Abrir menu de navegação"
+              aria-expanded="false"
+              aria-controls="mobile-nav"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </header>
+
+        <section class="hero" id="sobre" aria-labelledby="hero-title">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">
+              Portfólio &amp; currículo <span data-current-year></span>
+            </p>
+            <h1 id="hero-title">
+              Construindo<br /><em>possibilidades</em><br />com código.
+            </h1>
+            <p class="hero-intro">
+              Oi, eu sou a <strong>Suiany</strong>.<br />Desenvolvedora em
+              formação, curiosa por natureza e apaixonada por transformar
+              aprendizado em experiências digitais que fazem sentido.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#contato"
+                >Vamos conversar <span aria-hidden="true">↗</span></a
+              >
+              <a
+                class="text-link"
+                href="https://github.com/Suiany-Xavier"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub / Suiany-Xavier ↗</a
+              >
+            </div>
+          </div>
+
+          <div class="hero-art reveal" aria-hidden="true">
+            <div class="art-grid" aria-hidden="true"></div>
+            <div class="art-orbit orbit-one" aria-hidden="true"></div>
+            <div class="art-orbit orbit-two" aria-hidden="true"></div>
+            <div class="code-window">
+              <div class="window-top" aria-hidden="true">
+                <span></span><span></span><span></span><small>index.js</small>
+              </div>
+              <div class="code-lines" aria-hidden="true">
+                <p><i>const</i> <b>curiosity</b> = <em>true</em>;</p>
+                <p><i>while</i> (learning) {</p>
+                <p class="indent"><b>build</b>(<em>somethingNew</em>);</p>
+                <p>}</p>
+              </div>
+            </div>
+            <span class="art-label label-top">dev / 01</span>
+            <span class="art-label label-bottom">est. 2024</span>
+          </div>
+        </section>
+
+        <section
+          class="strengths section-block reveal"
+          id="forcas"
+          aria-labelledby="strengths-title"
+        >
+          <div class="section-heading">
+            <span class="section-number">01</span>
+            <h2 id="strengths-title">O que levo<br /><em>comigo.</em></h2>
+          </div>
+          <div class="strength-grid">
+            <article>
+              <span>01</span>
+              <h3>Aprender<br />fazendo</h3>
+              <p>
+                Cada desafio é uma oportunidade de sair da teoria e colocar a
+                mão no código.
+              </p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Olhar<br />colaborativo</h3>
+              <p>
+                Gosto de compartilhar descobertas, ouvir ideias e evoluir em
+                conjunto.
+              </p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Resolver com<br />intenção</h3>
+              <p>
+                Busco soluções simples, úteis e pensadas para as pessoas que vão
+                usá-las.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="projects section-block reveal"
+          id="projetos"
+          aria-labelledby="projects-title"
+        >
+          <div class="section-heading heading-row">
+            <div>
+              <span class="section-number">02</span>
+              <h2 id="projects-title">Projetos em<br /><em>destaque.</em></h2>
+            </div>
+            <a
+              class="text-link"
+              href="https://github.com/Suiany-Xavier?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Ver todos no GitHub ↗</a
+            >
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-visual tasks-visual">
+                <div class="task-panel">
+                  <span>MINHAS TAREFAS <b>+ 3</b></span>
+                  <div class="task done">✓ finalizar layout</div>
+                  <div class="task">○ estudar Java</div>
+                  <div class="task">○ revisar banco de dados</div>
+                </div>
+                <span class="visual-tag">01 / productivity</span>
+              </div>
+              <div class="project-info">
+                <div>
+                  <h3>Gerenciador de tarefas</h3>
+                  <p>Um espaço simples para organizar o que importa.</p>
+                </div>
+                <div class="project-meta">
+                  <span>JavaScript · LocalStorage</span
+                  ><a
+                    href="https://github.com/Suiany-Xavier/gerenciador-de-tarefas"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver Gerenciador de tarefas no GitHub"
+                    >↗</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-visual data-visual">
+                <div class="bars" aria-hidden="true">
+                  <i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <strong>produtos<br />sob controle</strong
+                ><span class="visual-tag">02 / back-end</span>
+              </div>
+              <div class="project-info">
+                <div>
+                  <h3>Gerenciador de produtos</h3>
+                  <p>
+                    Sistema web para cadastrar e gerenciar produtos, com banco
+                    de dados MySQL.
+                  </p>
+                </div>
+                <div class="project-meta">
+                  <span>PHP · MySQL</span>
+                  <a
+                    href="https://github.com/Suiany-Xavier/gerenciador-produtos"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver Gerenciador de produtos no GitHub"
+                    >↗</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-visual tasks-visual">
+                <div class="task-panel">
+                  <span>MEU DIA <b>+ 4</b></span>
+                  <div class="task done">✓ criar minha conta</div>
+                  <div class="task">○ ver o calendário</div>
+                  <div class="task">○ planejar a semana</div>
+                </div>
+                <span class="visual-tag">03 / mobile</span>
+              </div>
+              <div class="project-info">
+                <div>
+                  <h3>Meu Planner</h3>
+                  <p>
+                    Aplicativo mobile com login, cadastro, calendário e lista de
+                    tarefas por dia.
+                  </p>
+                </div>
+                <div class="project-meta">
+                  <span>Flutter · Dart</span>
+                  <a
+                    href="https://github.com/Suiany-Xavier/meu_planner"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver Meu Planner no GitHub"
+                    >↗</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-visual data-visual">
+                <div class="bars" aria-hidden="true">
+                  <i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <strong>Java na<br />prática</strong
+                ><span class="visual-tag">04 / java</span>
+              </div>
+              <div class="project-info">
+                <div>
+                  <h3>fabricaAuto</h3>
+                  <p>
+                    Programa em Java, orientado a objetos, inspirado em uma
+                    fábrica automotiva.
+                  </p>
+                </div>
+                <div class="project-meta">
+                  <span>Java · POO</span>
+                  <a
+                    href="https://github.com/Suiany-Xavier/fabricaAutomotiva"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver fabricaAuto no GitHub"
+                    >↗</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="tech section-block reveal"
+          id="tecnologias"
+          aria-labelledby="tech-title"
+        >
+          <div class="section-heading">
+            <span class="section-number">03</span>
+            <h2 id="tech-title">Tecnologias<br /><em>que uso.</em></h2>
+          </div>
+          <div class="tech-grid">
+            <article>
+              <h3>Linguagens</h3>
+              <ul class="tech-list">
+                <li>Java</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>Dart</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Front-end</h3>
+              <ul class="tech-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>React</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Back-end e banco de dados</h3>
+              <ul class="tech-list">
+                <li>Node.js</li>
+                <li>MySQL</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Mobile</h3>
+              <ul class="tech-list">
+                <li>Flutter</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Ferramentas</h3>
+              <ul class="tech-list">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Em estudo</h3>
+              <ul class="tech-list">
+                <li>Python</li>
+                <li>Estatística</li>
+                <li>Análise de Dados</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="journey section-block reveal"
+          id="jornada"
+          aria-labelledby="journey-title"
+        >
+          <div class="section-heading">
+            <span class="section-number">04</span>
+            <h2 id="journey-title">Minha<br /><em>jornada.</em></h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="year">2024 — presente</span>
+              <div class="dot" aria-hidden="true"></div>
+              <div>
+                <h3>Uniube</h3>
+                <p>
+                  Formação acadêmica e construção dos fundamentos de tecnologia,
+                  lógica e desenvolvimento.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="year">2026 — presente</span>
+              <div class="dot" aria-hidden="true"></div>
+              <div>
+                <h3>Tetra Educação</h3>
+                <p>
+                  Cursos voltados para a área de Banco de Dados, aprendendo a
+                  organizar, consultar e analisar informações.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="year">hoje</span>
+              <div class="dot dot-current" aria-hidden="true"></div>
+              <div>
+                <h3>Transformando estudo em produto</h3>
+                <p>
+                  Projetos autorais, experimentação e uma vontade constante de
+                  construir melhor.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="studies section-block reveal"
+          id="estudos"
+          aria-labelledby="studies-title"
+        >
+          <div class="section-heading heading-row">
+            <div>
+              <span class="section-number">05</span>
+              <h2 id="studies-title">Agora<br /><em>estudando.</em></h2>
+            </div>
+            <span class="update-note"
+              >atualizado em <time data-current-month-year></time
+            ></span>
+          </div>
+          <div class="study-list">
+            <div class="study-item">
+              <span class="study-icon" aria-hidden="true">▦</span>
+              <div>
+                <h3>Banco de Dados</h3>
+                <p>Tetra Educação</p>
+              </div>
+              <span class="study-status">em andamento</span>
+            </div>
+            <div class="study-item">
+              <span class="study-icon" aria-hidden="true">Σ</span>
+              <div>
+                <h3>Estatística Básica</h3>
+                <p>Tetra Educação</p>
+              </div>
+              <span class="study-status">em andamento</span>
+            </div>
+            <div class="study-item">
+              <span class="study-icon" aria-hidden="true">Py</span>
+              <div>
+                <h3>Introdução a Python</h3>
+                <p>Tetra Educação</p>
+              </div>
+              <span class="study-status">em andamento</span>
+            </div>
+            <div class="study-item">
+              <span class="study-icon" aria-hidden="true">Py</span>
+              <div>
+                <h3>Python para Análise de Dados</h3>
+                <p>Tetra Educação</p>
+              </div>
+              <span class="study-status">em andamento</span>
+            </div>
+            <div class="study-item">
+              <span class="study-icon" aria-hidden="true">%</span>
+              <div>
+                <h3>Análise de Dados</h3>
+                <p>Tetra Educação</p>
+              </div>
+              <span class="study-status">em andamento</span>
+            </div>
+            <div class="study-item">
+              <span class="study-icon" aria-hidden="true">Aa</span>
+              <div>
+                <h3>Inglês</h3>
+                <p>Tetra Educação · iniciante</p>
+              </div>
+              <span class="study-status">em andamento</span>
+            </div>
+          </div>
+          <div class="study-done">
+            <h3>Concluídos</h3>
+            <ul>
+              <li>Cyber Segurança <span>Cisco Networking Academy</span></li>
+              <li>Java &amp; Estruturas de Dados</li>
+            </ul>
+          </div>
+          <a
+            class="github-banner"
+            href="https://github.com/Suiany-Xavier"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><span class="github-mark" aria-hidden="true">◉</span
+            ><span
+              ><b>Mais código, experimentos e aprendizados</b
+              ><small>Acompanhe minha evolução no GitHub</small></span
+            ><strong aria-hidden="true">↗</strong></a
+          >
+        </section>
+
+        <!-- Seção de contato com footer semântico interno -->
+        <section id="contato" aria-labelledby="contact-title">
+          <footer>
+            <div>
+              <p class="eyebrow">Vamos construir algo?</p>
+              <h2 id="contact-title">Entre em<br />contato.</h2>
+            </div>
+            <div class="contact-links">
+              <a class="contact-button" href="mailto:suiany.tech@gmail.com"
+                >Enviar um email <span aria-hidden="true">↗</span></a
+              >
+              <a
+                class="contact-button"
+                href="https://www.linkedin.com/in/suiany-xavier-b90668338/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Conectar no LinkedIn <span aria-hidden="true">↗</span></a
+              >
+              <a
+                class="contact-button"
+                href="https://github.com/Suiany-Xavier"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ver projetos no GitHub <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <div class="footer-bottom">
+              <span>© <span data-current-year></span> Suiany Xavier</span
+              ><a href="#top">Voltar ao início ↑</a>
+            </div>
+          </footer>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

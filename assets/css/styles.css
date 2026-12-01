@@ -1,0 +1,11 @@
+/* Base e estrutura do layout */
+@import url("layout.css?v=7");
+
+/* Componentes e estilos visuais */
+@import url("components.css?v=7");
+
+/* Responsividade */
+@import url("responsive.css?v=7");
+
+/* Impressão */
+@import url("print.css?v=7");

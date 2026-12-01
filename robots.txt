@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://suiany-xavier.github.io/meu-curriculo-dev/sitemap.xml

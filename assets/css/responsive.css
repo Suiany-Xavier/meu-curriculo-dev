@@ -1,0 +1,172 @@
+@media (max-width: 1100px) {
+  .site-shell {
+    display: block;
+  }
+  .sidebar {
+    position: static;
+    width: auto;
+    min-height: auto;
+    height: 72px;
+    padding: 18px 22px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    flex-direction: row;
+    align-items: center;
+  }
+  .main-nav {
+    display: none;
+  }
+  .hamburger {
+    display: flex;
+    margin-left: auto;
+  }
+  .mobile-nav {
+    display: block;
+  }
+  .sidebar-footer {
+    margin: 0 0 0 auto;
+  }
+  .availability {
+    display: none;
+  }
+  .sidebar-links {
+    margin: 0;
+    gap: 12px;
+  }
+  .sidebar-links a:first-child {
+    display: none;
+  }
+  main {
+    display: block;
+  }
+  .topbar {
+    height: 70px;
+    padding: 0 22px;
+  }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    padding: 65px 22px 80px;
+    align-items: stretch;
+  }
+  .hero-art {
+    height: 310px;
+  }
+  h1 {
+    font-size: clamp(42px, 13vw, 72px);
+  }
+  .art-orbit {
+    width: 125%;
+    max-width: 390px;
+  }
+  .code-window {
+    top: 75px;
+    width: min(285px, calc(100% - 24px));
+  }
+  .section-block {
+    padding: 80px 22px;
+  }
+  .strength-grid {
+    grid-template-columns: 1fr;
+    margin-top: 55px;
+    gap: 38px;
+  }
+  .strength-grid h3 {
+    margin-top: 22px;
+  }
+  .tech-grid {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 55px;
+    gap: 38px;
+  }
+  .project-grid {
+    display: block;
+    margin-top: 55px;
+  }
+  .heading-row {
+    display: block;
+  }
+  .heading-row > .text-link,
+  .update-note {
+    display: block;
+    margin-top: 22px;
+  }
+  .project-card {
+    margin-bottom: 22px;
+  }
+  .project-large .project-visual,
+  .project-visual {
+    height: 290px;
+  }
+  .project-info {
+    display: block;
+  }
+  .project-meta {
+    margin-top: 22px;
+    justify-content: space-between;
+  }
+  .journey {
+    display: block;
+  }
+  .journey .timeline {
+    margin-top: 55px;
+  }
+  .timeline-item {
+    grid-template-columns: 90px 15px 1fr;
+    gap: 12px;
+  }
+  .study-item {
+    grid-template-columns: 38px 1fr;
+  }
+  .study-status {
+    grid-column: 2;
+  }
+  .github-banner {
+    padding: 18px;
+  }
+  .github-banner small {
+    line-height: 1.4;
+  }
+  footer {
+    display: block;
+    padding: 70px 22px 25px;
+  }
+  .contact-button {
+    display: inline-block;
+    margin-top: 40px;
+  }
+  .contact-links {
+    width: 100%;
+    margin-top: 40px;
+  }
+  .contact-links .contact-button {
+    margin-top: 0;
+  }
+  .footer-bottom {
+    display: grid;
+    gap: 14px;
+    margin-top: 75px;
+  }
+}
+
+/* ─── Telas muito pequenas (≤ 400px) ────────────────────────────────────── */
+@media (max-width: 400px) {
+  .hero {
+    padding: 48px 16px 60px;
+  }
+  .section-block {
+    padding: 64px 16px;
+  }
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+  footer {
+    padding: 56px 16px 22px;
+  }
+  .topbar {
+    padding: 0 16px;
+  }
+  .sidebar {
+    padding: 16px;
+  }
+}
